@@ -22,7 +22,3 @@ Writer and researcher in London. I use GitHub for the parts of my work that bene
 ## Methods and tools
 
 Python, R, geospatial and remote-sensing workflows, OpenStreetMap, HTML/CSS/JavaScript, Playwright, and macOS automation. Where a claim depends on computation or data, I keep the source material, generated outputs and verification path explicit.
-
-## Background
-
-Diploma of Higher Education in English Language and Linguistics, University of York, 2024.
