@@ -1,4 +1,4 @@
-Writer and researcher in London. I use GitHub for the parts of my work that benefit from being inspectable: research code and archived outputs, spatial analysis, publishing infrastructure, and local-first tools. My writing and photography are indexed on my portfolio. I also publish as Caitlyn Lye.
+Writer and researcher in London. I use GitHub for the parts of my work that benefit from being inspectable: research code and archived outputs, spatial analysis, publishing infrastructure, and local-first tools. My writing and photography are indexed on my portfolio.
 
 **[Portfolio](https://hanpuli.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/hanpuli/)** · **[Academia.edu](https://independent.academia.edu/LiHanpu)**
 
@@ -24,7 +24,5 @@ Writer and researcher in London. I use GitHub for the parts of my work that bene
 Python, R, geospatial and remote-sensing workflows, OpenStreetMap, HTML/CSS/JavaScript, Playwright, and macOS automation. Where a claim depends on computation or data, I keep the source material, generated outputs and verification path explicit.
 
 ## Background
-
-Graduate Diploma in Humanities and Social Sciences, **Distinction**, Queen Mary University of London, School of the Arts, 2026.
 
 Diploma of Higher Education in English Language and Linguistics, University of York, 2024.
