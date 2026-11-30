@@ -1,3 +1,5 @@
+<img src="assets/receipt.svg" width="330" alt="Receipt-style header in the manner of a Poetry Voucher receipt: Hanpu Li, writer and researcher, London. Items: research and writing, publishing, tools, archive. Total to pay GBP 0.00.">
+
 Writer and researcher in London, working across film criticism, digital publishing, photography and spatial research. Work goes on GitHub when it is better for being inspectable: research code with its outputs, publishing infrastructure, and the local tools I build for my own desk. Writing and photography are on my portfolio.
 
 **[Portfolio](https://hanpuli.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/hanpuli/)** · **[Academia.edu](https://independent.academia.edu/LiHanpu)**
