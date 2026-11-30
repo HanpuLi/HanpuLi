@@ -1,24 +1,24 @@
-Writer and researcher in London. I use GitHub for the parts of my work that benefit from being inspectable: research code and archived outputs, spatial analysis, publishing infrastructure, and local-first tools. My writing and photography are indexed on my portfolio.
+Writer and researcher in London, working across film criticism, digital publishing, photography and spatial research. Work goes on GitHub when it is better for being inspectable: research code with its outputs, publishing infrastructure, and the local tools I build for my own desk. Writing and photography are on my portfolio.
 
 **[Portfolio](https://hanpuli.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/hanpuli/)** · **[Academia.edu](https://independent.academia.edu/LiHanpu)**
 
-## Selected work
+## Research and writing
 
-### Research
+- **[On Takashi Miike’s First Love](https://hanpuli.github.io/writing/first-love/)**: a long-form film study, with a separate **[methods and verification repository](https://github.com/HanpuLi/first-love-verification)**.
+- **[The Material Footprint of Virtual Production](https://github.com/HanpuLi/shepperton-spatial-audit)**: a reproducible spatial audit of the Shepperton Studios expansion using OpenStreetMap, Earth observation and the planning record.
 
-- **[The Material Footprint of Virtual Production](https://github.com/HanpuLi/shepperton-spatial-audit)**: a reproducible spatial audit of the Shepperton Studios expansion using OpenStreetMap, Earth observation and planning evidence.
-- **[On Takashi Miike’s First Love](https://hanpuli.github.io/writing/first-love/)**: a long-form film study supported by a separate **[methods and verification repository](https://github.com/HanpuLi/first-love-verification)**.
-- **[London Chinatown Food & Beverage Analysis](https://github.com/HanpuLi/London_chinatown)**: an archived OpenStreetMap-based spatial analysis with a public interactive output.
+## Publishing
 
-### Publishing
+- **[Poetry Voucher](https://hanpuli.github.io/poetry-voucher/)**: an independent artist’s publication. A fictional poetry shop issues each poem as one continuous receipt-and-poem edition, in a browser-based system built for multilingual reading, accessibility and print.
 
-- **[Poetry Voucher](https://hanpuli.github.io/poetry-voucher/)**: an independent artist publication and browser-based publishing system built around multilingual reading, accessibility and print-oriented output.
+## Tools
 
-### Systems
+- **[ScopeRail](https://github.com/HanpuLi/scoperail)**: scoped local execution for MCP clients on macOS, with workspace-bound files, sandboxed processes, browser and native UI control, explicit grants, audit and provenance.
+- **[LumenDisplay](https://github.com/HanpuLi/LumenDisplay)**: a display manager for Apple Silicon Macs, with DDC/CI and HDR brightness, HiDPI on any external display, mirroring, virtual screens, and resolution changes that revert unless kept.
+- **[PhoSignal](https://github.com/HanpuLi/phosignal)**: a status light for ChatGPT, Codex and Claude Code, using the keyboard backlight and the MagSafe LED.
 
-- **[ScopeRail](https://github.com/HanpuLi/scoperail)**: a scoped local-execution runtime for MCP clients on macOS, with explicit workspace capabilities, sandboxed processes, browser/native UI control, audit and provenance.
-- **[PhoSignal](https://github.com/HanpuLi/phosignal)**: a local-first macOS status light for ChatGPT, Codex and Claude Code using the keyboard backlight and MagSafe LED.
+## Archive
 
-## Methods and tools
+- **[London Chinatown food and beverage analysis](https://github.com/HanpuLi/London_chinatown)**: an analysis of an archived OpenStreetMap snapshot, with a public interactive output.
 
-Python, R, geospatial and remote-sensing workflows, OpenStreetMap, HTML/CSS/JavaScript, Playwright, and macOS automation. Where a claim depends on computation or data, I keep the source material, generated outputs and verification path explicit.
+Where a claim depends on computation or data, the source material, generated outputs and verification path stay with it. Working tools: Python, R, geospatial and remote-sensing workflows, HTML/CSS/JavaScript, Playwright and macOS automation.
